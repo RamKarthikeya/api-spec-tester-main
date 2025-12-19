@@ -1,0 +1,4 @@
+project_id = "grbxmberuterpqpztflj"
+
+[functions.generate-tests]
+verify_jwt = false
